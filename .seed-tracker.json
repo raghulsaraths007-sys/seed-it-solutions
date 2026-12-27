@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.183-swap-halves-of-phone-number",
       "lastSolvedAt": "2026-12-27T02:58:56.280Z"
+    },
+    "Q0.180": {
+      "questionId": "Q0.180",
+      "title": "Reverse an Integer",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.180-reverse-an-integer",
+      "lastSolvedAt": "2026-12-27T13:18:44.384Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-27T02:58:56.280Z"
+  "lastSynced": "2026-12-27T13:18:44.384Z"
 }
