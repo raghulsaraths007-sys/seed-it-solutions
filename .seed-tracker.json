@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
       "lastSolvedAt": "2026-12-27T02:58:48.703Z"
+    },
+    "Q0.183": {
+      "questionId": "Q0.183",
+      "title": "Swap Halves of Phone Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.183-swap-halves-of-phone-number",
+      "lastSolvedAt": "2026-12-27T02:58:56.280Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-27T02:58:48.703Z"
+  "lastSynced": "2026-12-27T02:58:56.280Z"
 }
