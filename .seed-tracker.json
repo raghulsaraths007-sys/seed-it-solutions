@@ -91,8 +91,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
       "lastSolvedAt": "2026-12-27T02:58:22.502Z"
+    },
+    "Q0.179": {
+      "questionId": "Q0.179",
+      "title": "Frequency of Each Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
+      "lastSolvedAt": "2026-12-27T02:58:31.139Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-27T02:58:22.502Z"
+  "lastSynced": "2026-12-27T02:58:31.139Z"
 }
